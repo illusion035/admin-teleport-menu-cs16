@@ -1,5 +1,7 @@
 # CS 1.6 Admin Teleport Menu – AMXX Plugin
 
+**English** | [Български](README.bg.md)
+
 Teleport to any player or bring them to you from one menu, then send everybody back with one click. Made for admins of Counter-Strike 1.6 servers.
 
 **Free, with the source code (`.sma`) included.**
